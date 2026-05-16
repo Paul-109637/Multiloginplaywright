@@ -1,0 +1,12 @@
+# environment variables (VERY IMPORTANT)
+.env
+
+# Playwright auth sessions (login storage)
+playwright/.auth/
+
+# Playwright reports
+playwright-report/
+test-results/
+
+# node modules
+node_modules/
